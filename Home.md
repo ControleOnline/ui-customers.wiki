@@ -58,6 +58,7 @@ Esta pagina deve ser a porta de entrada do modulo. Quando o modulo precisar de d
 ### Pessoas, clientes e vínculos
 
 - [Cliente × Vendedor — vínculo e permissões](Cliente-Vendedor-Vinculo-e-Permissoes)
+- [Client Details — criar usuário (UsersTab)](Client-Details-Criar-Usuario)
 
 ### Módulos do mesmo fluxo
 
