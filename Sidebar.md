@@ -7,3 +7,4 @@
 
 * [Cliente × Vendedor](Cliente-Vendedor-Vinculo-e-Permissoes)
 * [Client Details — criar usuário](Client-Details-Criar-Usuario)
+* [Client Details — Colaboradores / refresh](Client-Details-EmployeesTab-Refresh)

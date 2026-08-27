@@ -59,6 +59,7 @@ Esta pagina deve ser a porta de entrada do modulo. Quando o modulo precisar de d
 
 - [Cliente × Vendedor — vínculo e permissões](Cliente-Vendedor-Vinculo-e-Permissoes)
 - [Client Details — criar usuário (UsersTab)](Client-Details-Criar-Usuario)
+- [Client Details — aba Colaboradores (EmployeesTab) e refresh](Client-Details-EmployeesTab-Refresh)
 
 ### Módulos do mesmo fluxo
 
