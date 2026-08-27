@@ -118,6 +118,7 @@ O smoke cobre o critério de aceite de #375: após “voltar” (regain de foco)
 | Cliente × Vendedor | https://github.com/ControleOnline/ui-customers/wiki/Cliente-Vendedor-Vinculo-e-Permissoes |
 | App home | https://github.com/ControleOnline/app-community/wiki |
 | Issue de origem | https://github.com/ControleOnline/app-community/issues/375 |
+| Preservação de capitalização (nome/alias) | https://github.com/ControleOnline/ui-customers/wiki/Client-Details-People-Name-Case |
 | Visões do app | https://github.com/ControleOnline/app-community/blob/master/MODOS_OPERACAO.md |
 
 Cópia versionada no Git: `docs/technical/Client-Details-EmployeesTab-Refresh.md`
