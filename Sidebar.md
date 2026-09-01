@@ -10,3 +10,4 @@
 * [Client Details — criar usuário](Client-Details-Criar-Usuario)
 * [Client Details — Colaboradores / refresh](Client-Details-EmployeesTab-Refresh)
 * [Client Details — capitalização nome/alias](Client-Details-People-Name-Case)
+* [Client Details — Mídias / avatar](Client-Details-Media-Avatar)
