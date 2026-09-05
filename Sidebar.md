@@ -7,7 +7,7 @@
 
 * [Cliente × Vendedor](Cliente-Vendedor-Vinculo-e-Permissoes)
 * [Client Details — Franquia/Filial](Client-Details-Franquia-Filial)
-* [Client Details — criar usuário](Client-Details-Criar-Usuario)
+* [Client Details — Usuários (listar/criar)](Client-Details-Criar-Usuario)
 * [Client Details — Colaboradores / refresh](Client-Details-EmployeesTab-Refresh)
 * [Client Details — capitalização nome/alias](Client-Details-People-Name-Case)
 * [Client Details — Mídias / avatar](Client-Details-Media-Avatar)

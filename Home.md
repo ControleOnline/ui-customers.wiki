@@ -59,7 +59,7 @@ Esta pagina deve ser a porta de entrada do modulo. Quando o modulo precisar de d
 
 - [Cliente × Vendedor — vínculo e permissões](Cliente-Vendedor-Vinculo-e-Permissoes)
 - [Client Details — aba Franquia/Filial (PJ → PJ)](Client-Details-Franquia-Filial)
-- [Client Details — criar usuário (UsersTab)](Client-Details-Criar-Usuario)
+- [Client Details — Usuários (UsersTab): listar e criar](Client-Details-Criar-Usuario)
 - [Client Details — aba Colaboradores (EmployeesTab) e refresh](Client-Details-EmployeesTab-Refresh)
 - [Client Details — preservação de capitalização (nome/alias)](Client-Details-People-Name-Case)
 - [Client Details — aba Mídias e gerenciador de avatar](Client-Details-Media-Avatar)
