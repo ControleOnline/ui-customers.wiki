@@ -11,3 +11,4 @@
 * [Client Details — Colaboradores / refresh](Client-Details-EmployeesTab-Refresh)
 * [Client Details — capitalização nome/alias](Client-Details-People-Name-Case)
 * [Client Details — Mídias / avatar](Client-Details-Media-Avatar)
+* [Client Details — abas e navegação](Client-Details-Abas-Navegacao)

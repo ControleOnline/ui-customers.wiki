@@ -63,6 +63,7 @@ Esta pagina deve ser a porta de entrada do modulo. Quando o modulo precisar de d
 - [Client Details — aba Colaboradores (EmployeesTab) e refresh](Client-Details-EmployeesTab-Refresh)
 - [Client Details — preservação de capitalização (nome/alias)](Client-Details-People-Name-Case)
 - [Client Details — aba Mídias e gerenciador de avatar](Client-Details-Media-Avatar)
+- [Client Details — abas e navegação (sem Categories)](Client-Details-Abas-Navegacao)
 
 ### Módulos do mesmo fluxo
 
