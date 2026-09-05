@@ -61,6 +61,7 @@ Esta pagina deve ser a porta de entrada do modulo. Quando o modulo precisar de d
 - [Client Details — aba Franquia/Filial (PJ → PJ)](Client-Details-Franquia-Filial)
 - [Client Details — Usuários (UsersTab): listar e criar](Client-Details-Criar-Usuario)
 - [Client Details — aba Colaboradores (EmployeesTab) e refresh](Client-Details-EmployeesTab-Refresh)
+- [Lista employees-index / filtros linkType (ui-people)](https://github.com/ControleOnline/ui-people/wiki/People-List-LinkType-Filters-Employees-Index)
 - [Client Details — preservação de capitalização (nome/alias)](Client-Details-People-Name-Case)
 - [Client Details — aba Mídias e gerenciador de avatar](Client-Details-Media-Avatar)
 - [Client Details — abas e navegação (sem Categories)](Client-Details-Abas-Navegacao)

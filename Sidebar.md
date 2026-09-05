@@ -12,3 +12,4 @@
 * [Client Details — capitalização nome/alias](Client-Details-People-Name-Case)
 * [Client Details — Mídias / avatar](Client-Details-Media-Avatar)
 * [Client Details — abas e navegação](Client-Details-Abas-Navegacao)
+* [employees-index filtros linkType (ui-people)](https://github.com/ControleOnline/ui-people/wiki/People-List-LinkType-Filters-Employees-Index)
