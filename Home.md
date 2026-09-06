@@ -74,3 +74,7 @@ Esta pagina deve ser a porta de entrada do modulo. Quando o modulo precisar de d
 | `ui-customers` (detalhe / aba Vendedores) | https://github.com/ControleOnline/ui-customers/wiki |
 | `api-platform-people` (backend de vínculos) | https://github.com/ControleOnline/api-platform-people/wiki |
 | App home | https://github.com/ControleOnline/app-community/wiki |
+
+### Fluxos transversais de pessoas
+
+- [Cadastro de Pessoas, Contatos, Usuários e Vendedores (ui-people)](https://github.com/ControleOnline/ui-people/wiki/Cadastro-de-Pessoas-Contatos-Usuarios-e-Vendedores) — regras PF/PJ, contatos e usuários no fluxo completo
